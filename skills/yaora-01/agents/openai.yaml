@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yaora 01"
+  short_description: "Yaora 01 · v1.1.5"
+  default_prompt: "请使用 $yaora-01，先说明权限与操作影响，并等待我指定查询或提交。"
